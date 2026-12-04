@@ -1,0 +1,37 @@
+text,message_type,category
+Көше шамы жанбай тұр,issue,lighting
+Көшедегі шамдар өшіп қалды,issue,lighting
+Ауладағы жарықтандыру істемейді,issue,lighting
+Не работает уличное освещение,issue,lighting
+Фонари на улице не горят,issue,lighting
+Көшеде жарық жоқ қараңғы,issue,lighting
+Су қысымы төмендеп кетті,issue,water
+Үйде ауыз су жоқ,issue,water
+Құбырдан су ағып жатыр,issue,water
+В домах пропала холодная вода,issue,water
+Из трубы течет вода,issue,water
+Слабый напор воды,issue,water
+Үйде электр жарығы өшіп қалды,issue,electricity
+Тоқ жиі сөнеді,issue,electricity
+В квартире отключилось электричество,issue,electricity
+В доме нет света,issue,electricity
+Жолда шұңқыр пайда болды,issue,road
+Жолдың асфальты ойылып кеткен,issue,road
+На дороге большая яма,issue,road
+Асфальт на проезжей части разрушен,issue,road
+Қоқыс контейнері толып тұр,issue,waste
+Ауладан қоқыс шығарылмай жатыр,issue,waste
+Мусор во дворе не вывозят,issue,waste
+Контейнеры переполнены отходами,issue,waste
+Үйде жылу жоқ батарея суық,issue,heating
+Жылу берілмей қалды,issue,heating
+В квартире холодные батареи,issue,heating
+Отключили отопление,issue,heating
+109 нөміріне қалай хабарласуға болады,question,other
+Қайда қоңырау шаламыз,question,other
+Как связаться с оператором,question,other
+Скажите куда обращаться,question,other
+Жөндеуге рақмет,thanks,other
+Көмектеріңізге көп рақмет,thanks,other
+Спасибо за помощь,thanks,other
+Благодарю за быстрый ответ,thanks,other
